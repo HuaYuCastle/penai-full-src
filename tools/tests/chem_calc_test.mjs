@@ -152,6 +152,19 @@ for (const q of NEG) {
   ok(q + ' 不应触发', chemCalcFromQuestion(q) === null, String(chemCalcFromQuestion(q)).slice(0, 40))
 }
 
+// ---- 同位素语境守卫：核素问题不能答成普通元素卡片 ----
+const ISOTOPE_SHOULD_DEFER = [
+  '请解释碳-14（14C）同位素的用途，以及它的质子数、中子数。',
+  '碳-14的质子数是多少',
+  '14C的质子数和中子数',
+  '铀-235的质子数'
+]
+for (const q of ISOTOPE_SHOULD_DEFER) {
+  ok(q + ' 交模型', chemCalcFromQuestion(q) === null, String(chemCalcFromQuestion(q)).slice(0, 40))
+}
+ok('碳原子的质子数仍走元素卡片', /碳（C，6 号元素）/.test(chemCalcFromQuestion('碳原子的质子数是多少') || ''))
+ok('3C 产品不误伤同位素守卫', chemCalcFromQuestion('3C 产品的价格') === null)
+
 // ---- 稳健性 ----
 ok('空串不触发', chemCalcFromQuestion('') === null)
 ok('超长问题不触发', chemCalcFromQuestion('水'.repeat(100) + '的摩尔质量') === null)
