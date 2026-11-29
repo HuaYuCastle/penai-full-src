@@ -1,0 +1,24 @@
+{
+  "pages": {
+    "index": "pages/chat/chat.vue",
+    "settings": "pages/settings/settings.vue",
+    "keyboard": "pages/keyboard/keyboard.vue",
+    "gallery": "pages/gallery/gallery.vue",
+    "probe": "pages/probe/probe.vue",
+    "chemprobe": "pages/chemprobe/chemprobe.vue",
+    "fracprobe": "pages/fracprobe/fracprobe.vue",
+    "lewisprobe": "pages/lewisprobe/lewisprobe.vue",
+    "stereoprobe": "pages/stereoprobe/stereoprobe.vue",
+    "eqprobe": "pages/eqprobe/eqprobe.vue",
+    "scanprobe": "pages/scanprobe/scanprobe.vue",
+    "mols": "pages/mols/mols.vue",
+    "history": "pages/history/history.vue",
+    "stars": "pages/stars/stars.vue",
+    "gstprobe": "pages/gstprobe/gstprobe.vue",
+    "calcprobe": "pages/calcprobe/calcprobe.vue",
+    "mathprobe": "pages/mathprobe/mathprobe.vue",
+    "physprobe": "pages/physprobe/physprobe.vue",
+    "pinprobe": "pages/pinprobe/pinprobe.vue",
+    "license": "pages/license/license.vue"
+  }
+}

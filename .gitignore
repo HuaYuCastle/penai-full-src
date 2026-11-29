@@ -1,0 +1,20 @@
+node_modules/
+node_modules.broken/
+.nm-npm/
+dist/
+.falcon_/
+.falcon_tmp/
+.temp/
+.tmp/
+.screenshots/
+*.amr
+*.log
+*.pyc
+__pycache__/
+.DS_Store
+
+# 开发期临时产物与截图：不属于源码
+tools/tmp/
+tools/shots/
+*.png.b64
+node_modules
